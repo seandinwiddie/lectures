@@ -16,6 +16,18 @@ The curriculum is organized into five main sections:
 
 ---
 
+## The Skill
+
+The working contract taught across this curriculum is published as a coding-agent skill in its own repository: **[functional-programming-composition/fp](https://github.com/functional-programming-composition/fp)**.
+
+```bash
+npx skills@latest add functional-programming-composition/fp
+```
+
+The lectures in this repository remain the long-form teaching material behind it. See [skills/README.md](./skills/README.md) for what the skill covers.
+
+---
+
 ## Resources
 
 ### Real-World Application
